@@ -1,0 +1,17 @@
+*.class
+
+.git
+nb-configuration.xml
+target/
+build/
+.classpath
+.project
+.settings/
+test-output/
+todo.txt
+usecaseone.txt
+
+.eclipse-pmd
+.idea/
+*.iml
+/.nb-gradle/
